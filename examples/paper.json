@@ -1,0 +1,19 @@
+{
+  "width": 512,
+  "heads": 8,
+  "layers": 6,
+  "interests": 6,
+  "dropout": 0.1,
+  "temperature": 0.07,
+  "orth_weight": 0.01,
+  "max_history": 50,
+  "recent": 800,
+  "middle_end": 2000,
+  "middle_stride": 16,
+  "early_stride": 64,
+  "batch_size": 256,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.00001,
+  "warmup": 1000,
+  "train_stride": 1
+}

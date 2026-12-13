@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the MuSeR paper when using this method."
+title: "MuSeR multi-interest retrieval in PyTorch"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - name: "MuSeR project contributors"
+preferred-citation:
+  type: article
+  title: "MuSeR: Scalable Long-sequence Recommendation with Multi-interest Modeling"
+  journal: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2609.23677"
+  authors:
+    - {family-names: Fu, given-names: Yongkang}
+    - {family-names: Bao, given-names: Beining}
+    - {family-names: Jiang, given-names: Yu}
+    - {family-names: Zhao, given-names: Xiangyu}
+    - {family-names: Wei, given-names: Hongyang}
+    - {family-names: Chen, given-names: Guangxing}
+    - {family-names: Yang, given-names: Zuodong}
+    - {family-names: Li, given-names: Shantao}
+    - {family-names: Wu, given-names: Zonggang}
+    - {family-names: Lu, given-names: Yuqi}
+    - {family-names: Qin, given-names: Shouke}
+    - {family-names: Liu, given-names: Hanmeng}
+    - {family-names: Wang, given-names: Maolin}

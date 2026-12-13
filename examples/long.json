@@ -1,0 +1,12 @@
+{
+  "width": 64,
+  "heads": 4,
+  "layers": 2,
+  "interests": 6,
+  "max_history": 100000,
+  "recent": 800,
+  "middle_end": 2000,
+  "middle_stride": 16,
+  "early_stride": 64,
+  "batch_size": 2
+}
